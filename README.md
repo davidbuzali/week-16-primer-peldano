@@ -10,7 +10,7 @@ A Spanish-language resource and evidence-handoff rehearsal for RR. HH. and quali
 - [Packet](docs/PACKET.md), [persona evidence](docs/PERSONA.md), [mechanical evidence](docs/TESTING.md) and [decisions](DECISIONS.md)
 - [Week 16 submission checklist](docs/SUBMISSION_CHECKLIST.md)
 
-The release continues the Primer Peldaño history. The [Week 14 calculator](https://week-15-primer-peldano.vercel.app/tarifa) and [worker-evidence demo](https://week-15-primer-peldano.vercel.app/evidence) remain accessible.
+This repository carries forward the [Week 15 Primer Peldaño history](https://github.com/davidbuzali/week-15-primer-peldano). The [Week 14 calculator](https://week-15-primer-peldano.vercel.app/tarifa) and [worker-evidence demo](https://week-15-primer-peldano.vercel.app/evidence) remain accessible.
 
 Use Node 22 and pnpm. Run `pnpm install --frozen-lockfile`, then `pnpm dev`. Checks are `pnpm test`, `pnpm typecheck`, `pnpm lint` and `pnpm build`.
 

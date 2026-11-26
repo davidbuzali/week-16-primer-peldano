@@ -1,6 +1,6 @@
 # Week 16 · Individual hardening
 
-- Continued the existing Primer Peldaño repo and Vercel project. The defense uses five ordered panels at /about. The pilot remains a proposed MX$12,000 for one vacancy and up to five reviews. Workers pay MX$0.
+- Continued the existing Primer Peldaño build and Vercel project. Published Week 16 to a dedicated GitHub repository with the original commit history. The defense uses five ordered panels at /about. The pilot remains a proposed MX$12,000 for one vacancy and up to five reviews. Workers pay MX$0.
 - Fixed keyboard arrival from the case and rehearsal links. The original URL fragment scrolled without focusing the named section. A focusable native target now gives keyboard users a clear starting point.
 - Applied the maintained Next.js and React patches and reran the production suite. Kept the Week 15 claim review gate after it rejected the private unsupported claim. The review accepted a statement limited to the documented OCC publication workflow.
 - Promoted the tested Week 16 build to the existing Vercel production alias. The anonymous production replay confirmed the mobile download, keyboard fix, defense and existing routes. [Vercel deployment](https://vercel.com/davidbuzali/week-15-primer-peldano/A7fFbwMHAkK1BW785Rvo44e26p5B)

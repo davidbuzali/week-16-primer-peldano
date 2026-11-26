@@ -110,7 +110,7 @@ endobj
 15 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/davidbuzali/week-15-primer-peldano/tree/codex/week-16-hardening)
+/S /URI /Type /Action /URI (https://github.com/davidbuzali/week-16-primer-peldano)
 >> /Border [ 0 0 0 ] /Rect [ 188.3375 455.16 314.7667 467.4 ] /Subtype /Link /Type /Annot
 >>
 endobj
@@ -588,7 +588,7 @@ endobj
 endobj
 33 0 obj
 <<
-/Author (David Buzali) /CreationDate (D:20261125191832-06'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261125191832-06'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (David Buzali) /CreationDate (D:20261125192549-06'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261125192549-06'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (\(unspecified\)) /Title (Build packet \267 David Buzali) /Trapped /False
 >>
 endobj
@@ -650,34 +650,34 @@ xref
 0002829183 00000 n 
 0002829367 00000 n 
 0002829561 00000 n 
-0002829791 00000 n 
-0002830021 00000 n 
-0002830250 00000 n 
-0002830480 00000 n 
-0002830737 00000 n 
-0002831496 00000 n 
-0002859291 00000 n 
-0002859549 00000 n 
-0002860731 00000 n 
-0002861501 00000 n 
-0002892486 00000 n 
-0002892732 00000 n 
-0002893896 00000 n 
-0002894655 00000 n 
-0002916963 00000 n 
-0002917226 00000 n 
-0002918434 00000 n 
-0002918504 00000 n 
-0002918801 00000 n 
-0002918887 00000 n 
-0002921441 00000 n 
-0002923632 00000 n 
-0002926589 00000 n 
-0002928860 00000 n 
+0002829762 00000 n 
+0002829992 00000 n 
+0002830221 00000 n 
+0002830451 00000 n 
+0002830708 00000 n 
+0002831467 00000 n 
+0002859262 00000 n 
+0002859520 00000 n 
+0002860702 00000 n 
+0002861472 00000 n 
+0002892457 00000 n 
+0002892703 00000 n 
+0002893867 00000 n 
+0002894626 00000 n 
+0002916934 00000 n 
+0002917197 00000 n 
+0002918405 00000 n 
+0002918475 00000 n 
+0002918772 00000 n 
+0002918858 00000 n 
+0002921412 00000 n 
+0002923603 00000 n 
+0002926560 00000 n 
+0002928831 00000 n 
 trailer
 <<
 /ID 
-[<61573096cba0c2347a8c566a1d82321e><61573096cba0c2347a8c566a1d82321e>]
+[<7ffca999efd8c41f255a3740badcb026><7ffca999efd8c41f255a3740badcb026>]
 % ReportLab generated PDF document -- digest (opensource)
 
 /Info 33 0 R
@@ -685,5 +685,5 @@ trailer
 /Size 40
 >>
 startxref
-2930881
+2930852
 %%EOF
