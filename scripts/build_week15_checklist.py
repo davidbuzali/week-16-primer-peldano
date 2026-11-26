@@ -6,7 +6,7 @@ from reportlab.pdfgen import canvas
 
 
 OUTPUT = Path(__file__).resolve().parents[1] / "public" / "semana-15" / "lista-rh.pdf"
-REHEARSAL_URL = "https://week-15-primer-peldano.vercel.app/#ensayo"
+REHEARSAL_URL = "https://week-16-primer-peldano.vercel.app/#ensayo"
 SOURCE_URL = "https://supportcenter.occ.com.mx/hc/es/articles/41245639854737-Publica-tu-primera-vacante-en-OCC"
 NAVY, TEAL, PAPER, AMBER = map(HexColor, ("#102D3F", "#0E625B", "#F5F0E6", "#EED8A7"))
 

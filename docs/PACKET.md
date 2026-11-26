@@ -50,9 +50,9 @@ flowchart LR
 
 ## Release evidence
 
-The Vercel production alias served the Week 16 release in a signed-out browser. The 390 × 844 phone check confirmed the local UTF-8 download. The same keyboard task moved focus to the rehearsal after the fix. [Live release](https://week-15-primer-peldano.vercel.app/) · [Five-panel defense](https://week-15-primer-peldano.vercel.app/about) · [Week 16 source and history](https://github.com/davidbuzali/week-16-primer-peldano)
+The 390 × 844 phone check in a signed-out browser confirmed the local UTF-8 download. The same keyboard task moved focus to the rehearsal after the fix. Week 16 has a dedicated evaluation URL. [Live release](https://week-16-primer-peldano.vercel.app/) · [Five-panel defense](https://week-16-primer-peldano.vercel.app/about) · [Week 16 source and history](https://github.com/davidbuzali/week-16-primer-peldano)
 
-The [Week 16 deployment](https://vercel.com/davidbuzali/week-15-primer-peldano/A7fFbwMHAkK1BW785Rvo44e26p5B) continues the [initial Week 15 release](https://vercel.com/davidbuzali/week-15-primer-peldano/BNuQW8hnCAtbp266h7eFcoCkR6Gr) and the [Week 15 handoff fix](https://vercel.com/davidbuzali/week-15-primer-peldano/3QEHXdHbEDuU5nMJq8V7pD2z7qtB).
+The [dedicated Week 16 project](https://vercel.com/davidbuzali/week-16-primer-peldano) continues the [first hardening deployment](https://vercel.com/davidbuzali/week-15-primer-peldano/A7fFbwMHAkK1BW785Rvo44e26p5B), the [initial Week 15 release](https://vercel.com/davidbuzali/week-15-primer-peldano/BNuQW8hnCAtbp266h7eFcoCkR6Gr) and the [Week 15 handoff fix](https://vercel.com/davidbuzali/week-15-primer-peldano/3QEHXdHbEDuU5nMJq8V7pD2z7qtB).
 
 ---
 

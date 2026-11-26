@@ -4,7 +4,7 @@
 
 ### 0:00–0:35 · Open the public case
 
-Start in a signed-out window on the [live site](https://week-15-primer-peldano.vercel.app/). Use a phone or a 390 × 844 browser viewport. Open **Ver caso de turno**. Say who uses this workflow and why it matters before the first CV filter. Point out the fictitious case and how Calidad asks for a written, criterion-linked clarification.
+Start in a signed-out window on the [live site](https://week-16-primer-peldano.vercel.app/). Use a phone or a 390 × 844 browser viewport. Open **Ver caso de turno**. Say who uses this workflow and why it matters before the first CV filter. Point out the fictitious case and how Calidad asks for a written, criterion-linked clarification.
 
 ### 0:35–1:35 · Complete and download the practice agreement
 
@@ -16,7 +16,7 @@ Return to the case. Use the [before snapshot](assets/week16-focus-before.png) wi
 
 ### 2:15–3:00 · Open the defense
 
-Open the [five-panel defense](https://week-15-primer-peldano.vercel.app/about). Walk through need, product, users, price and next step. Describe MX$12,000 as an employer pricing hypothesis and MX$0 as the worker price. Explain the next field check. With a participating employer, run two equally eligible fictional cases through its real routing process and confirm that Calidad gives both a reason by the agreed date. The public rehearsal does not send cases.
+Open the [five-panel defense](https://week-16-primer-peldano.vercel.app/about). Walk through need, product, users, price and next step. Describe MX$12,000 as an employer pricing hypothesis and MX$0 as the worker price. Explain the next field check. With a participating employer, run two equally eligible fictional cases through its real routing process and confirm that Calidad gives both a reason by the agreed date. The public rehearsal does not send cases.
 
 ### 3:00–3:30 · Explain what changed your mind
 

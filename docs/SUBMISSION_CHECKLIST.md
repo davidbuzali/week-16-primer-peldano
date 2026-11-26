@@ -1,7 +1,7 @@
 # Week 16 submission
 
-- [Public Vercel release](https://week-15-primer-peldano.vercel.app/) and [dedicated Week 16 GitHub repository](https://github.com/davidbuzali/week-16-primer-peldano).
-- [Five-panel defense](https://week-15-primer-peldano.vercel.app/about).
+- [Public Vercel release](https://week-16-primer-peldano.vercel.app/) and [dedicated Week 16 GitHub repository](https://github.com/davidbuzali/week-16-primer-peldano).
+- [Five-panel defense](https://week-16-primer-peldano.vercel.app/about).
 - [Build packet PDF](../output/pdf/week16/PACKET_David_Buzali.pdf) and [synthetic persona PDF](../output/pdf/week16/PERSONA_David_Buzali.pdf). The persona walkthrough was conducted in the build chat at David's direction.
 - BUILDCHAT_David_Buzali.pdf is delivered locally for the private course submission. It contains the original conversation through the export.
 - David will record DEMO_David_Buzali.mp4. The [timed walkthrough and reflection](DEMO_SCRIPT.md) use the live release and verified before-and-after evidence.
