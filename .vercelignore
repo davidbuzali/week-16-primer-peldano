@@ -1,6 +1,6 @@
 .git
 .vercel
-docs
+/docs
 output
 scripts
 tests
