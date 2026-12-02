@@ -21,6 +21,8 @@ export function Editorial({ children }: { children: ReactNode }) {
           <Link href="/about">Defensa del proyecto</Link>
           <Link href="/tarifa">Calculadora del piloto</Link>
           <Link href="/evidence">Demo de evidencia</Link>
+          <Link href="/docs">Documentación</Link>
+          <Link href="/actividad">Actividad</Link>
         </nav>
       </footer>
     </div>

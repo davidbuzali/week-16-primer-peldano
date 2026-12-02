@@ -1,4 +1,10 @@
-# Week 15 implementation and visual prompts
+# Week 17 transfer prompt
+
+Use the published fictional case and review criterion from the RR. HH. materials. Rewrite the decision for a worker deciding whether to share an account. Use plain Mexican Spanish. Explain what the person can omit, who will review the account, when a response is due, and how to confirm receipt. Keep the existing application available. Mark the text as fictional and identify which promise the employer must verify before the text can be used at a real vacancy. Do not infer hiring, savings, or verification of the account.
+
+The result and evidence check appear in the transfer section of the [integrated packet](PACKET.md).
+
+## Week 15 implementation and visual prompts
 
 Extend Primer Peldaño for the person defining a second-shift textile quality vacancy in Mexico. Ship a fictional case, a PDF checklist and a field note. Both outreach pieces lead to a client-only four-choice rehearsal. Keep the Week 14 calculator and worker evidence workflow reachable. Use the synthetic label wherever the worked scenario could be read as a result. Advance to field distribution after David approves the messages and the intended recipients have opted in.
 

@@ -1,4 +1,20 @@
-# Primer Peldaño · Week 16 recording guide
+# Primer Peldaño · Week 17 final walkthrough
+
+Begin in a signed-out browser at the [Week 17 release](https://week-17-primer-peldano.vercel.app/). Open the release, calculator, defense, activity and docs before recording so transitions stay within five minutes. Present one uninterrupted walkthrough.
+
+**0:00–0:35 · Need and decision.** Show Home and open Caso de turno. Say: “Primer Peldaño helps a Mexican textile hiring team define what it will consider before a CV filter hides relevant experience. I defended the employer commitment before worker effort. I’ll demonstrate the working rehearsal using fictional data.”
+
+**0:35–1:55 · One working journey.** In the fictional seam case, show the defect, action and check, then activate Ensayar el acuerdo with Enter. Press Tab once to reach the first field. Choose the defect–action–check criterion, a description written by the person, the quality lead and five working days. Generate and download the agreement. Point out who routes the account and when Calidad answers. Say: “The agreement is a local download. This run sends no account and supplies no hiring outcome.”
+
+**1:55–2:40 · Defense and commercial decision.** Open About and point to the five panels, 10:1 memo and worker protections. Open the simulator. State the proposal of MX$12,000 per vacancy for up to five reviews, MX$0 for the worker and assumed MX$6,000 delivery cost. At that price the 10:1 hurdle is MX$120,000 in comparable value. Keep the existing checklist if it can deliver the same review and the app adds no measurable improvement.
+
+**2:40–3:35 · Evidence and creative transfer.** Show Activity and the docs links. The keyboard arrival failed before the fix and moved to the rehearsal on retest. The fictional persona helped identify the issue. State 0 documented distinct external users, no documented field sends or repeat use, and no accepted pilot price. Show the case and printable checklist as the existing path for opted-in WhatsApp contacts to reply in the same thread. Explain that the worker-facing wording in the packet reuses the seam case and claim review; it replaces recruiter language with what a worker can share, omit, and expect. The employer still needs to prove the handoff and confirmation.
+
+**3:35–4:10 · Shadow decision.** Show the guidance or About. If the account goes missing or Calidad demands a confidential detail previously marked optional, pause invitations. RR. HH. traces the authorized record and leaves the ordinary application active. For a real review, a named person in Calidad applies the same criterion to the permitted account and a redacted log.
+
+**4:10–5:00 · Next test and roadmap.** Show the three roadmap items in Docs. First run two equally eligible fictional cases through one cooperating employer’s real channel before its usual CV filter. Both must reach Calidad and get a criterion-linked reply in five working days. After that rehearsal, count voluntary use, completed review and optional worker feedback separately at one real opening. The roadmap is receipt confirmation, a brief editable account, and restricted follow-up tracking. End on the next decision: whether the checklist is enough.
+
+## Primer Peldaño · Week 16 recording guide
 
 **Deliverable** · DEMO_David_Buzali.mp4 · 3:00 walkthrough and 0:30 reflection.
 

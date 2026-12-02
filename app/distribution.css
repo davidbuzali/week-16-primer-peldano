@@ -73,6 +73,19 @@
 .distribution-result p { margin-block: 13px; }
 .distribution-article { max-width: 770px; margin-inline: auto; padding-block: 47px 54px; }
 .distribution-article h1 { font-size: clamp(2.7rem, 6.5vw, 5.2rem); text-wrap: unset; }
+.distribution-body { margin-top: 25px; padding-top: 18px; border-top: 1px solid #c7bcab; }
+.distribution-body h2 { margin-bottom: 9px; }
+.distribution-body p + p, .distribution-body p + a { margin-top: 10px; }
+.distribution-body a, .distribution-evaluation a { color: var(--edition-accent); text-decoration: underline; text-underline-offset: .16em; }
+.distribution-body > a { display: inline-block; }
+.distribution-evaluation ul, .distribution-evaluation ol { margin: 20px 0; padding-inline-start: 1.35rem; }
+.distribution-evaluation ul { list-style: disc; }
+.distribution-evaluation ol { list-style: decimal; }
+.distribution-evaluation li + li { margin-top: 9px; }
+.distribution-evaluation dl { margin: 20px 0; }
+.distribution-evaluation dt { margin-top: 10px; }
+.distribution-evaluation dd { margin: 3px 0 0; }
+.distribution-evaluation p + p { margin-top: 12px; }
 .distribution-steps { margin-block: 26px; padding: 0; list-style: none; }
 .distribution-steps li { padding-block: 19px; border-top: 1px solid #c7bcab; }
 .distribution-steps h2 { font-size: clamp(1.5rem, 4vw, 2.05rem); margin-bottom: 6px; }

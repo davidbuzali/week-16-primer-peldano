@@ -1,3 +1,49 @@
+# Primer Peldaño · Week 17 Demo Day
+
+**David Buzali · Individual Business Bending · 2 December 2026**
+
+[Evaluator release](https://week-17-primer-peldano.vercel.app/) · [Source branch](https://github.com/davidbuzali/week-16-primer-peldano/tree/codex/week-17-business) · [Documentation and roadmap](https://week-17-primer-peldano.vercel.app/docs) · [Activity](https://week-17-primer-peldano.vercel.app/actividad)
+
+## One journey and one defended decision
+
+A Mexican textile RR. HH. lead can move from the public case and printable checklist to a fictional second-shift vacancy, select the criterion, permitted evidence, reviewer role, and time window, then download the agreement locally. The existing evidence demo, local activity and pricing calculator remain available. At a real opening I would publish the terms before asking the worker for effort and route the authorized account to Calidad before the first CV filter. The worker owns the choice to share. The employer owns routing and the response.
+
+The Week 16 browser evidence shows a successful mobile download and a keyboard retest after focus previously stayed on the document body. The Mar persona was fictional. The documented result concerns the public workflow. The real hiring route, worker benefit, hiring outcomes, and employer willingness to pay remain unverified.
+
+## Pricing, distribution, and cumulative activity
+
+The employer pilot proposal is MX$12,000 for one vacancy and up to five reviews. Workers pay MX$0. Estimated variable delivery cost is MX$6,000. The 10:1 hurdle at that price is MX$120,000 of comparable value. These are assumptions. Compare the same task in both workflows using staff time, clarification, and completed criterion-linked responses. If the existing checklist suffices, keep it unless the application adds measurable value.
+
+**0 documented distinct real external users/testers** in the available venture records against a target of ten. No real outreach sends are documented and opens/downloads are unmeasured. Neither repeat use nor a real completed handoff is verified. There is no documented pilot price acceptance or payment. Mechanical runs, simulated persona walkthroughs, teaching illustrations, and Team Bending participation do not enter the activity count.
+
+The existing opt-in path shares the case and PDF checklist via one-to-one WhatsApp. Both point to the same rehearsal. A consenting recipient can respond in the same thread, confirming an action or naming what was missing. Count each person once with coded records and report aggregate stages. The public evidence demo also offers anonymous local feedback and a participant-controlled export. Its device events are not aggregated adoption.
+
+## Creative transfer to a worker deciding whether to share
+
+I reran the existing research, drafting, claim-review, and style steps on the same fictional seam case. I reused the defect, action, and check, the case-to-criterion structure, and the review gate that blocked an unsupported savings claim in Week 16. For a worker I replaced recruiter setup language with what they may share or omit, who sees it, and when they can expect confirmation and a response.
+
+> Ejemplo ficticio. Si quieres, puedes contar cómo detectaste una costura abierta, qué hiciste y cómo comprobaste el resultado. Puedes omitir nombres, cifras y documentos confidenciales. RR. HH. te confirmará cuando Calidad reciba tu relato. La persona revisora indicada responderá en cinco días hábiles. Puedes continuar con tu postulación habitual.
+
+The source supports the vacancy-drafting decision and the demo illustrates the example. Judgment was required to keep the account optional, avoid equating a receipt with verification, and keep the quoted promises conditional on an employer demonstrating the actual handoff. This was a simulated content exercise using an existing scenario.
+
+## Team conditions, security, and next test
+
+The Team Blueprint records agreed conditions. Before worker effort, secure the employer commitment, preserve consent and ordinary application, and record a criterion-linked human response. Its agreed questions ask what happens if HR never routes the account, why a spreadsheet would not suffice, and whether a worker must name a supervisor. My response is to verify routing first, keep the simpler workflow if it succeeds, and leave names optional. Attendance and live question attribution remain unconfirmed. The agreed imaginary allocation does not measure demand.
+
+The public rehearsal uses allowlisted fictional options, bounded inputs, and a browser-only download. The public flow has no applicant account intake or database writes. The optional Supabase migration enables owner-scoped row access. Any live pilot uses the employer’s restricted channel and minimal permitted evidence. If an authorized account disappears or a reviewer demands a detail declared optional, pause invitations, check affected references, and rehearse again before reopening.
+
+The next test is two equally eligible, fictional accounts through one cooperating employer’s actual routing process. Both should reach Calidad before the usual filter, get a receipt, and receive a criterion-linked response within five working days. Then test one real vacancy with voluntary worker participation. Track whether the offer was seen, used, and reviewed. Ask about time and disclosure separately, with no impact on the worker’s application.
+
+## V2 roadmap
+
+1. Receipt from Calidad, because an RR. HH. acknowledgement cannot show that the account reached the reviewer.
+2. Brief editable account for a worker whose CV omits relevant work and who cannot share a previous employer’s records.
+3. Restricted status and due-date follow-up for RR. HH., subject to a comparison against the current checklist.
+
+## Record the final walkthrough
+
+**0:00–0:35** Home and fictional case, then the decision to require employer commitment. **0:35–1:55** Keyboard path, four choices, and actual local download. **1:55–2:40** Defense, proposed price and 10:1 inputs. **2:40–3:35** Activity, existing opt-in path, and worker-language transfer. **3:35–4:10** Consent, privacy, and stop conditions. **4:10–5:00** Three roadmap proposals and the next field test. See the [full recording guide](https://github.com/davidbuzali/week-16-primer-peldano/blob/codex/week-17-business/docs/DEMO_SCRIPT.md).
+
 # Primer Peldaño · Week 16 Hardening
 
 **David Buzali · Individual release defense · 25 November 2026**

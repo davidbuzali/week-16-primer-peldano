@@ -1,6 +1,11 @@
-# Primer Peldaño · Week 16
+# Primer Peldaño · Week 17 Demo Day
 
 A Spanish-language resource and evidence-handoff rehearsal for RR. HH. and quality leads opening a Mexican textile quality-control vacancy.
+
+- [Week 17 release](https://week-17-primer-peldano.vercel.app/) · [Documentation and roadmap](https://week-17-primer-peldano.vercel.app/docs) · [Documented activity](https://week-17-primer-peldano.vercel.app/actividad)
+- [Integrated Week 17 packet](docs/PACKET.md) · [Five-minute walkthrough guide](docs/DEMO_SCRIPT.md) · [Submission files](docs/SUBMISSION_CHECKLIST.md)
+
+## Prior release
 
 - [Production release](https://week-16-primer-peldano.vercel.app/)
 - [Five-panel defense](https://week-16-primer-peldano.vercel.app/about)

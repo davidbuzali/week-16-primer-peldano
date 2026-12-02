@@ -44,6 +44,17 @@ export default function About() {
             <Link href="/revision">Ver los límites de la revisión</Link>
           </li>
         </ol>
+        <section id="valor" className="distribution-body">
+          <h2>Memo de valor 10:1</h2>
+          <p>Hipótesis por vacante: MX$12,000 por hasta cinco revisiones, con un costo variable estimado de MX$6,000. A ese precio, 10:1 exige MX$120,000 de valor comparable. Los importes son supuestos y aún falta medir el valor.</p>
+          <p>Primero mide con el mismo criterio la revisión habitual y la alternativa: minutos del personal, aclaraciones y respuestas completas. Si la lista de RR. HH. resuelve el traspaso, la aplicación debe demostrar una mejora adicional antes de sustituirla.</p>
+          <Link href="/tarifa">Explorar los supuestos en la calculadora</Link>
+        </section>
+        <section id="limites" className="distribution-body">
+          <h2>Condiciones para proteger a la persona candidata</h2>
+          <p>Antes de pedir evidencia, publica qué se acepta, quién revisa y cuándo responderá. La persona puede omitir nombres, cifras y documentos confidenciales, y conservar su postulación habitual. Una respuesta humana debe explicar cómo se aplicó el criterio.</p>
+          <p>Si un relato no llega o se exige un dato que se anunció como opcional, pausa nuevas invitaciones. RR. HH. usa la referencia existente para recuperar el relato autorizado y prueba el traspaso antes de volver a abrirlo. <Link href="/revision">Consultar la guía de revisión</Link></p>
+        </section>
       </article>
     </Editorial>
   )

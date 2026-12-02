@@ -327,7 +327,7 @@ export default function VentureApp({ supabaseConfigured }: { supabaseConfigured:
           </>
         )}
 
-        <section className="mt-6 rounded-[1.6rem] border border-[var(--line)] bg-[var(--panel)] p-5 md:p-6" aria-labelledby="local-log-title">
+        <section id="registro-local" className="mt-6 rounded-[1.6rem] border border-[var(--line)] bg-[var(--panel)] p-5 md:p-6" aria-labelledby="local-log-title">
           <div className="flex flex-wrap items-center justify-between gap-5">
             <div>
               <p className="text-xs font-extrabold uppercase tracking-[.18em] text-[var(--teal)]">Registro de prueba</p>

@@ -1,4 +1,10 @@
-# Week 16 · Individual hardening
+# Week 17 · Demo Day integration
+
+- Kept the Spanish case, four-choice rehearsal, local export, pricing calculator, defense, checklist, and evidence demo. Added evaluation navigation, the 10:1 memo, the worker protections, the existing-document index, and an activity page sourced to the course records.
+- Kept the employer’s existing hiring channel and checklist as the first comparison. A worker may voluntarily share a permitted personal account. RR. HH. must be able to route it before the usual CV filter, and Calidad must respond against the published criterion by the agreed date. The worker’s assessment of effort and disclosure is optional and recorded separately.
+- Used the agreed Week 17 Team Blueprint conditions as design evidence. A fictional handoff, mechanical test or imaginary investment does not establish actual use or willingness to pay.
+
+## Week 16 · Individual hardening
 
 - Continued the existing Primer Peldaño build and Vercel project. Published Week 16 to a dedicated GitHub repository with the original commit history. The defense uses five ordered panels at /about. The pilot remains a proposed MX$12,000 for one vacancy and up to five reviews. Workers pay MX$0.
 - Fixed keyboard arrival from the case and rehearsal links. The original URL fragment scrolled without focusing the named section. A focusable native target now gives keyboard users a clear starting point.
